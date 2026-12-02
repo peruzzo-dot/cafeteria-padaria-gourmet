@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafeteria Gourmet | Élevé Café Contemporâneo</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppiins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    <header>
+        <nav class="container">
+            <div class="logo">Café<span>Dourado</span></div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Cardápio</a></li>
+                <li><a href="#contato">Encomenda</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-text">
+            <h1>Sabor que o tempo abraça.</h1>
+            <p>Pães de longa fermentação e confeitaria artesanal de alto padrão.</p>
+            <a href="#menu" class="btn-principal">Explorar Cardápio</a>
+        </div>
+    </section>
+
+    <main class="container" id="menu">
+        <h2 class="titulo-secao">Nossas Delícias Gourmet</h2>
+
+        <div class="grid-produtos">
+            <div class="card">
+                <div class="tag">Destaque</div>
+                <img src="images/cafe-pistache.jpg" alt="Café de Pistache Gourmet" class="img-produto">
+                <h3>Café de Pistache Artesanal</h3>
+                <p>Nossa assinatura: espresso premium com creme de pistache puro.</p>
+                <span class="preco">R$ 22,00</span>
+            </div>
+
+            <div class="card">
+                <img src="images/croissants.jpg" alt="Combo de Croissants" class="img-produto">
+                <h3>Combo de Croissants</h3>
+                <p>Chocolate, Doce de Leite, Pistache ou Ninho com Morango.</p>
+                <span class="preco">A partir de R$ 16,00</span>
+            </div>
+
+            <div class="card">
+                <img src="images/torta-morango.jpg" alt="Torta Ganache de Morango" class="img-produto">
+                <h3>Torta de Chocolate com Ganache</h3>
+                <p>Massa artesanal com morangos frescos e chocolate belga.</p>
+                <span class="preco">R$ 115,00 (Inteira)</span>
+            </div>
+        </div>
+    </main>
+<section id="contato" class="secao-encomendas">
+    <div class="container">
+        <h2 class="titulo-secao">Faça sua Encomenda</h2>
+        <p class="subtitulo">Preencha os dados abaixo e entraremos em contato para confirmar seu pedido gourmet.</p>
+        
+        <form id="form-pedido" class="form-container">
+            <div class="campo">
+                <label for="nome">Nome Completo</label>
+                <input type="text" id="nome" placeholder="Seu nome aqui" required>
+            </div>
+
+            <div class="campo">
+                <label for="produto">O que deseja encomendar?</label>
+                <select id="produto" required>
+                    <option value="" disabled selected>Selecione uma delícia...</option>
+                    <option value="cafe-pistache">Café de Pistache (Para consumo local)</option>
+                    <option value="croissants">Combo de Croissants</option>
+                    <option value="torta-chocolate">Torta Ganache de Chocolate</option>
+                    <option value="torta-ninho">Torta de Leite Ninho</option>
+                    <option value="torta-pistache">Torta de Pistache</option>
+                    <option value="bolo-cenoura">Bolo de Cenoura com Chocolate</option>
+                    <option value="pao-longa">Pão de Longa Fermentação</option>
+                </select>
+            </div>
+
+            <div class="campo">
+                <label for="mensagem">Observações ou data de retirada</label>
+                <textarea id="mensagem" rows="4" placeholder="Ex: Quero a torta para sábado às 10h."></textarea>
+            </div>
+
+            <button type="submit" class="btn-enviar">Enviar Pedido via WhatsApp</button>
+        </form>
+    </div>
+</section>
+    <script src="script.js"></script>
+</body>
+</html>
